@@ -1,0 +1,8 @@
+//
+// Created by unimage on 2026/9/12.
+//
+
+#ifndef SENSORLESSFOC_USER_CALLBACK_H
+#define SENSORLESSFOC_USER_CALLBACK_H
+
+#endif //SENSORLESSFOC_USER_CALLBACK_H
